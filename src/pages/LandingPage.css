@@ -1,0 +1,45 @@
+.landing-page {
+  /* Use your own image from the assets folder */
+  background-image: url('../assets/hero-background.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.landing-header {
+  background-color: rgba(0, 0, 0, 0.5); /* Dark overlay for text readability */
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 600px;
+}
+
+.company-name {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  font-family: 'Georgia', serif;
+}
+
+.company-paragraph {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.get-started-btn {
+  background-color: #28a745; /* A nice green color */
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.get-started-btn:hover {
+  background-color: #218838; /* A darker green for hover */
+}
